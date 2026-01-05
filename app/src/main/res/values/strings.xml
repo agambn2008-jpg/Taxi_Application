@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Taxi Application</string>
+    <string-array name="Locations_array">
+        <item>רושלים </item>
+        <item>מודיעין</item>
+        <item>תל אביב</item>
+        <item>אילת</item>
+        <item>אזור הצפון</item>
+    </string-array>
+
+
+    <string-array name="Payments_array">
+        <item> Credit Card </item>
+        <item> Cash </item>
+        <item> ApplePay</item>
+        <item> GooglePay </item>
+        <item> PayPal </item>
+    </string-array>
+</resources>

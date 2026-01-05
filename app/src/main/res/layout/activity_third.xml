@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E9D7D7"
+    tools:context=".ThirdActivity">
+
+
+    <TextView
+        android:id="@+id/tvInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/chicken_pie"
+        android:gravity="center"
+        android:padding="50dp"
+        android:text="Hi Agam Banayan your TAXI is on the way !"
+        android:textColor="#090909"
+        android:textSize="26dp" />
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/chicken_pie"
+        android:gravity="center"
+        android:text="please select a Payment method :"
+        android:textSize="20dp"/>
+
+
+    <Spinner
+        android:id="@+id/spPayments"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:spinnerMode="dropdown"/>
+
+    <VideoView
+        android:id="@+id/vivi"
+        android:layout_width="410dp"
+        android:layout_height="230dp"
+
+        />
+
+    <Button
+        android:id="@+id/btnTashloom"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="50dp"
+        android:width="20dp"
+        android:backgroundTint="#E0A4A4"
+        android:text="לביצוע עוד הזמנה" />
+
+    <Button
+        android:id="@+id/btnListView"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:layout_marginTop="-108dp"
+        android:layout_marginBottom="50dp"
+        android:width="20dp"
+        android:backgroundTint="#E0A4A4"
+        android:text="לחץ לאישור התשלום" />
+
+
+</LinearLayout>
